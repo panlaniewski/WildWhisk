@@ -1,222 +1,222 @@
 [
     {
         "id": 0,
-        "titile": "Brit Premium Dog Puppy",
+        "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "price": 16.99,
         "category": "dogs",
         "weight": 50,
         "amount": 1,
         "sale": 0,
-        "lables": [ "popular", "good deal" ]
+        "labels": [ "popular", "good deal" ]
     },
     {
         "id": 1,
-        "titile": "Scratching post SmartCat",
+        "title": "Scratching post SmartCat",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "price": 39.99,
         "category": "cats",
         "weight": 50,
         "amount": 1,
         "sale": 0,
-        "lables": [ "popular", "best for cats" ]
+        "labels": [ "popular", "best for cats" ]
     },
     {
         "id": 2,
-        "titile": "Dog toy a monkey with 19 squeakers",
+        "title": "Dog toy a monkey with 19 squeakers",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "price": 19.99,
         "category": "dogs",
         "weight": 50,
         "amount": 1,
         "sale": 0,
-        "lables": [ "popular", "best for dogs" ]
+        "labels": [ "popular", "best for dogs" ]
     },
     {
         "id": 3,
-        "titile": "Cat food PERFECT FIT for cats",
+        "title": "Cat food PERFECT FIT for cats",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "price": 19.99,
         "category": "cats",
         "weight": 50,
         "amount": 1,
         "sale": 25,
-        "lables": [ "popular", "sale" ]
+        "labels": [ "popular", "sale" ]
     },
     {
         "id": 4,
-        "titile": "Sunsun Goldfish Aquarium",
+        "title": "Sunsun Goldfish Aquarium",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "price": 29.99,
         "category": "fish",
         "weight": 50,
         "amount": 1,
         "sale": 25,
-        "lables": [ "best for fish", "sale" ]
+        "labels": [ "best for fish", "sale" ]
     },
     {
         "id": 5,
-        "titile": "Cat toy Fishing rod",
+        "title": "Cat toy Fishing rod",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "price": 4.99,
         "category": "cats",
         "weight": 50,
         "amount": 1,
         "sale": 0,
-        "lables": [ "best for cats" ]
+        "labels": [ "best for cats" ]
     },
     {
         "id": 6,
-        "titile": "Spacious Bird Cage Feather Palace",
+        "title": "Spacious Bird Cage Feather Palace",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "price": 29.99,
         "category": "birds",
         "weight": 50,
         "amount": 1,
         "sale": 0,
-        "lables": [ "popular", "best for birds" ]
+        "labels": [ "popular", "best for birds" ]
     },
     {
         "id": 7,
-        "titile": "Adjustable stand with bowls chrome",
+        "title": "Adjustable stand with bowls chrome",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "price": 9.99,
         "category": "dogs",
         "weight": 50,
         "amount": 1,
         "sale": 0,
-        "lables": [ "best for dogs" ]
+        "labels": [ "best for dogs" ]
     },
     {
         "id": 8,
-        "titile": "Brit Premium Dog Puppy",
+        "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "price": 16.99,
         "category": "",
         "weight": 50,
         "amount": 1,
         "sale": 0,
-        "lables": [ ]
+        "labels": [ ]
     },
     {
         "id": 9,
-        "titile": "Brit Premium Dog Puppy",
+        "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "price": 16.99,
         "category": "",
         "weight": 50,
         "amount": 1,
         "sale": 0,
-        "lables": [ ]
+        "labels": [ ]
     },
     {
         "id": 10,
-        "titile": "Brit Premium Dog Puppy",
+        "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "price": 16.99,
         "category": "",
         "weight": 50,
         "amount": 1,
         "sale": 0,
-        "lables": [ ]
+        "labels": [ ]
     },
     {
         "id": 11,
-        "titile": "Brit Premium Dog Puppy",
+        "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "price": 16.99,
         "category": "",
         "weight": 50,
         "amount": 1,
         "sale": 0,
-        "lables": [ ]
+        "labels": [ ]
     },
     {
         "id": 12,
-        "titile": "Brit Premium Dog Puppy",
+        "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "price": 16.99,
         "category": "",
         "weight": 50,
         "amount": 1,
         "sale": 0,
-        "lables": [ ]
+        "labels": [ ]
     },
     {
         "id": 13,
-        "titile": "Brit Premium Dog Puppy",
+        "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "price": 16.99,
         "category": "",
         "weight": 50,
         "amount": 1,
         "sale": 0,
-        "lables": [ ]
+        "labels": [ ]
     },
     {
         "id": 14,
-        "titile": "Brit Premium Dog Puppy",
+        "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "price": 16.99,
         "category": "",
         "weight": 50,
         "amount": 1,
         "sale": 0,
-        "lables": [ ]
+        "labels": [ ]
     },
     {
         "id": 15,
-        "titile": "Brit Premium Dog Puppy",
+        "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "price": 16.99,
         "category": "",
         "weight": 50,
         "amount": 1,
         "sale": 0,
-        "lables": [ ]
+        "labels": [ ]
     },
     {
         "id": 16,
-        "titile": "Brit Premium Dog Puppy",
+        "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "price": 16.99,
         "category": "",
         "weight": 50,
         "amount": 1,
         "sale": 0,
-        "lables": [ ]
+        "labels": [ ]
     },
     {
         "id": 17,
-        "titile": "Brit Premium Dog Puppy",
+        "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "price": 16.99,
         "category": "",
         "weight": 50,
         "amount": 1,
         "sale": 0,
-        "lables": [ ]
+        "labels": [ ]
     },
     {
         "id": 18,
-        "titile": "Brit Premium Dog Puppy",
+        "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "price": 16.99,
         "category": "",
         "weight": 50,
         "amount": 1,
         "sale": 0,
-        "lables": [ ]
+        "labels": [ ]
     },
     {
         "id": 19,
-        "titile": "Brit Premium Dog Puppy",
+        "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "price": 16.99,
         "category": "",
         "weight": 50,
         "amount": 1,
         "sale": 0,
-        "lables": [ ]
+        "labels": [ ]
     }
 ]
