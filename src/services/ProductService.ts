@@ -6,7 +6,7 @@ export const productAPI = createApi({
     baseQuery: fetchBaseQuery({ baseUrl: "https://68a49258c123272fb9b332a9.mockapi.io" }),
     endpoints: (build) => ({
         fetchAllProducts: build.query<IProduct[], { limit?: number; page?: number }>({
-            query: ({limit, page}) => ({
+            query: ({limit = 20, page = 1}) => ({
                 url: "/products",
                 params: { page, limit }
             })

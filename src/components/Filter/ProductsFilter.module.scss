@@ -1,0 +1,20 @@
+@use "../../App.scss" as *;
+
+.category {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+.btn {
+    font-size: 36px;
+    font-weight: 500;
+    padding: 11px 49px;
+    border-radius: 30px;
+    background-color: var(--bg-color);
+    transition: all .2s ease;
+}
+.active {
+    background-color: var(--orange-color);
+    color: #FFFF;
+    transition: all .2s ease;
+}

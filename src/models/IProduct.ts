@@ -1,17 +1,25 @@
-type Labels = 'popular' | 
-            'good deal' | 
-            'best for dogs' | 
-            'best for cats' | 
-            'best for fish' | 
-            'best for birds' | 
-            'sale';
+type Labels = 
+    'popular' | 
+    'good deal' | 
+    'best for dogs' | 
+    'best for cats' | 
+    'best for fish' | 
+    'best for birds' | 
+    'sale';
+
+export type Category = 
+    'all' |
+    'cats' |
+    'dogs' |
+    'birds' |
+    'fish';
 
 export interface IProduct {
     id: number;
     title: string;
     description?: string;
     price: number;
-    category: string;
+    category: Category;
     weight?: number;
     amount?: number;
     sale?: number;

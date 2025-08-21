@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+
+$minWidth: 320px;
+$maxWidthContainer: 1352px;
+$mobilelWidth: 767.98px;
+$maxWidth: 1440;
+$FontFamily: 'Fredoka', sans-serif;
+$fontSize: 22px;
+
+:root {
+   --main-color: #292D32;
+   --body-bg-color: #FFFCEB;
+   --bg-color: #FFFFFF;
+   --orange-color: #FFAC37;
+   --green-color: #3FC743;
+   --red-color: #FB4949;
+   --sale-color: #C73F3F;
+   --light-yellow: #FFF3A5;
+   --light-blue: #81E8FF;
+   --pink-color: #FF81D1;
+   --light-green: #81FF90;
+   --light-purple: #819BFF;
+   --purple: #AB81FF;
+}
+@mixin adaptiveValue($value, $pcValue, $mobValue) {
+   $addValue: $pcValue - $mobValue;
+   $maxWidth: $maxWidth - 320;
+   #{$value}: calc(#{$mobValue + px} + #{$addValue} * ((100vw - 320px) / #{$maxWidth}));
+}
+@mixin adaptivFont($pcSize, $mobSize) {
+   $addSize: $pcSize - $mobSize;
+   $maxWidth: $maxWidth - 320;
+   font-size: calc(#{$mobSize + px} + #{$addSize} * ((100vw - 320px) / #{$maxWidth}));
+}
+// ------------------------------------------------------------------------------------------------------------
+* {
+   padding: 0;
+   margin: 0;
+   border: 0;
+}
+
+*,
+*:before,
+*:after {
+   -moz-box-sizing: border-box;
+   -webkit-box-sizing: border-box;
+   box-sizing: border-box;
+}
+
+:focus,
+:active {
+   outline: none;
+}
+
+a:focus,
+a:active {
+   outline: none;
+}
+
+nav,
+footer,
+header,
+aside {
+   display: block;
+}
+
+html,
+body {
+   height: 100%;
+   width: 100%;
+   font-size: 100%;
+   line-height: 1;
+   font-size: $fontSize;
+   -ms-text-size-adjust: 100%;
+   font-family: $FontFamily;
+   color: var(--main-color);
+   background: var(--bg-color);
+   font-weight: 600;
+}
+
+input,
+button,
+textarea {
+   font-family: inherit;
+}
+
+input:-ms-clear {
+   display: none;
+}
+
+input {
+   &:focus {
+      &::placeholder {
+         font-size: 0;
+      }
+   }
+}
+
+button {
+   cursor: pointer;
+   background: transparent;
+}
+
+button::-moz-focus-inner {
+   padding: 0;
+   border: 0;
+}
+
+a,
+a:visited {
+   text-decoration: none;
+}
+
+a:hover {
+   text-decoration: none;
+}
+
+ul,
+li {
+   list-style: none;
+}
+
+img {
+   vertical-align: top;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+   font-size: inherit;
+   font-weight: inherit;
+}
+
+a {
+   color: var(--main-color);
+}
+/**/
+#root {
+   min-height: 100%;
+   overflow: hidden;
+   display: flex;
+   flex-direction: column;
+}
+
+[class*='_container'] {
+   max-width: $maxWidthContainer + 30px;
+   margin: 0 auto;
+   padding: 0 15px;
+}
+
+._bg-img {
+   position: relative;
+}
+
+._bg-img img {
+   position: absolute;
+   width: 100%;
+   height: 100%;
+   top: 0;
+   left: 0;
+   object-fit: cover;
+}
+
+[hidden] {
+   display: none;
+}
+
+.page {
+   padding-top: 150px;
+   flex: 1 1 auto;
+   background-color: var(--body-bg-color);
+}
+
