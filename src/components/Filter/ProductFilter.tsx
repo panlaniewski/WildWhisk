@@ -6,7 +6,7 @@ interface IProductFilter {
     filter?: string;
     setFilter: (arg: string) => void;
 }
-const categories: Category[] = ["all", "cats", "dogs", "birds", "fish"];
+const categories: Category[] = [ "all", "cats", "dogs", "birds", "fish" ];
 
 const ProductFilter: FC<IProductFilter> = ({ filter, setFilter }) => {
     return (

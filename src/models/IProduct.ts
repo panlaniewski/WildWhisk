@@ -1,4 +1,4 @@
-type Labels = 
+export type Labels = 
     'popular' | 
     'good deal' | 
     'best for dogs' | 
