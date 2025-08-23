@@ -1,0 +1,36 @@
+@use "../../App.scss" as *;
+
+.wrapper {
+    max-width: $maxWidthContainer + 30px;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+.body {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 16px 0;
+}
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.title {
+    font-size: 24px;
+    font-weight: 500;
+    padding-top: 5px;
+}
+.item {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 20px;
+    font-weight: 500;
+}
+.desc {
+    text-align: center;
+    padding: 10px;
+    border-top: 1px solid #D9D9D9;
+}

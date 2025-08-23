@@ -1,6 +1,7 @@
 import { useState, type FC } from 'react'
 import styles from "./Select.module.scss"
 import type { Labels } from '../../../models/IProduct';
+import type { IFilter } from '../../../App';
 
 interface Option {
     value: string | Labels;
@@ -9,20 +10,20 @@ interface Option {
 
 interface ISelect {
     options: Option[];
-    value?: string;
-    onChange: (arg: string) => void;
+    filter: IFilter;
+    setFilter: (arg: IFilter) => void;
 }
 
-const Select: FC<ISelect> = ({options, value, onChange}) => {
+const Select: FC<ISelect> = ({options, filter, setFilter}) => {
     const [isOpen, setIsOpen] = useState<boolean>(false);
     const [selectedOption, setSelectedOption] = useState<Option | undefined>(
-        options.find(option => option.value === value)
+        options.find(option => option.value === filter.sort)
     );
     
     const handleSelect = (option: Option) => {
         setSelectedOption(option);
         setIsOpen(false);
-        onChange(option.value); 
+        setFilter({...filter, sort: option.value}); 
     };
     
     return (
