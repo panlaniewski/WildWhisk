@@ -18,6 +18,7 @@ export interface IProduct {
     id: number;
     title: string;
     description?: string;
+    img_url: string;
     price: number;
     category: Category;
     weight?: number;

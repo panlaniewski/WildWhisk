@@ -14,7 +14,7 @@ export interface IFilter {
 }
 
 const App = () => {
-    const { data: products } = productAPI.useFetchAllProductsQuery({page: 1, limit: 8});
+    const { data: products, isLoading, error } = productAPI.useFetchAllProductsQuery({page: 1, limit: 8});
     const [filter, setFilter] = useState<IFilter>({ sort: 'popular', query: '', category: 'all' });
     const filteredProducts = useProductsFilter(products ? products : [], filter.sort, filter.query, filter.category);
 
@@ -25,6 +25,8 @@ const App = () => {
                 filteredProducts={filteredProducts} 
                 filter={filter}
                 setFilter={setFilter}
+                isLoading={isLoading}
+                error={error}
             />
            <Footer />
         </>

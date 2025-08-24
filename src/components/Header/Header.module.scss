@@ -44,6 +44,13 @@
     border-radius: 20px;
     background-color: var(--orange-color);
     position: relative;
+    transition: background-color .3s ease;
+    @media(any-hover: hover) {
+        &:hover {
+            background-color: #eea238;
+            transition: background-color .3s ease;
+        }
+    }
 }
 .counter {
     position: absolute;
@@ -59,4 +66,11 @@
     font-size: 20px;
     color: #FFFF;
     font-weight: 600;
+}
+.favorites_empty {
+    height: 100%;
+    font-size: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }

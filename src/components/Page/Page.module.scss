@@ -1,0 +1,32 @@
+@use "../../App.scss" as *;
+
+.page {
+   padding: 150px 0 45px 0;
+   flex: 1 1 auto;
+   background-color: var(--body-bg-color);
+}
+.container {
+    max-width: $maxWidthContainer + 30px;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+.head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+.body {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 38px;
+    padding-top: 56px;
+}
+.loading {
+    font-size: 48px;
+}
+.error {
+    font-size: 48px;
+    color: var(--red-color);
+}

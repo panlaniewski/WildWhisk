@@ -1,7 +1,9 @@
 import { combineReducers, configureStore } from "@reduxjs/toolkit";
 import { productAPI } from "../services/ProductService";
+import FavoriteReducer from "./reducers/FavoritesSlice";
 
 const rootReducer = combineReducers({
+    FavoriteReducer,
     [productAPI.reducerPath]: productAPI.reducer,
 })
 

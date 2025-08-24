@@ -3,18 +3,24 @@ import type { IProduct } from '../../models/IProduct'
 import type { IFilter } from '../../App';
 import ProductFilter from '../Filter/ProductFilter'
 import Select from '../UI/Select/Select'
+import styles from "./Page.module.scss"
+import ProductItem from '../ProductItem/ProductItem';
+import type { FetchBaseQueryError } from '@reduxjs/toolkit/query';
+import type { SerializedError } from '@reduxjs/toolkit';
 
 interface IPage {
     filteredProducts: IProduct[];
     filter: IFilter;
     setFilter: (arg: IFilter) => void;
+    isLoading: boolean;
+    error: FetchBaseQueryError | SerializedError | undefined;
 }
 
-const Page: FC<IPage> = ({filteredProducts, filter, setFilter}) => {
+const Page: FC<IPage> = ({filteredProducts, filter, setFilter, isLoading, error}) => {
     return (
-        <div className="page">
-            <div className="page__container">
-                <div className="page__head head">
+        <div className={styles.page}>
+            <div className={styles.container}>
+                <div className={styles.head}>
                     <ProductFilter filter={filter} setFilter={setFilter} />
                     <Select
                         filter={filter}
@@ -27,9 +33,11 @@ const Page: FC<IPage> = ({filteredProducts, filter, setFilter}) => {
                         ]}  
                     />
                 </div>
-                <div className="page__body">
+                <div className={styles.body}>
+                    {isLoading && <div className={styles.loading}>Loading...</div>}
+                    {error && <div className={styles.error}>Error! Cannot load products</div>}
                     {filteredProducts && filteredProducts.map(product => 
-                        <div className="">{product.id + 1}. {product.title}</div>
+                        <ProductItem key={product.id} product={product} />
                     )}
                 </div>
             </div>
@@ -37,4 +45,4 @@ const Page: FC<IPage> = ({filteredProducts, filter, setFilter}) => {
     )
 }
 
-export default Page
+export default Page;

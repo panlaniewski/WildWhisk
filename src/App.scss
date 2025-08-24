@@ -14,6 +14,7 @@ $fontSize: 22px;
    --orange-color: #FFAC37;
    --green-color: #3FC743;
    --red-color: #FB4949;
+   --light-red: #FF8181;
    --sale-color: #C73F3F;
    --light-yellow: #FFF3A5;
    --light-blue: #81E8FF;
@@ -76,6 +77,7 @@ body {
    color: var(--main-color);
    background: var(--bg-color);
    font-weight: 600;
+   overflow-y: scroll;
 }
 
 input,
@@ -168,16 +170,4 @@ a {
    display: none;
 }
 
-.page {
-   padding-top: 150px;
-   flex: 1 1 auto;
-   background-color: var(--body-bg-color);
-   &__head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-   }
-}
 
