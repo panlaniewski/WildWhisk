@@ -10,6 +10,11 @@ export const productAPI = createApi({
                 url: "/products",
                 params: { page, limit }
             })
+        }),
+        fetchById: build.query<IProduct, string | undefined>({
+            query: (id) => ({
+                url: `/products/${id}`,
+            })
         })
     })
 })

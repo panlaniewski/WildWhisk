@@ -1,6 +1,6 @@
 [
     {
-        "id": 0,
+        "id": "0",
         "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "img_url": "00",
@@ -12,7 +12,7 @@
         "labels": [ "popular", "good deal" ]
     },
     {
-        "id": 1,
+        "id": "1",
         "title": "Scratching post SmartCat",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "img_url": "01",
@@ -24,7 +24,7 @@
         "labels": [ "popular", "best for cats" ]
     },
     {
-        "id": 2,
+        "id": "2",
         "title": "Dog toy a monkey with 19 squeakers",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "img_url": "02",
@@ -36,7 +36,7 @@
         "labels": [ "popular", "best for dogs" ]
     },
     {
-        "id": 3,
+        "id": "3",
         "title": "Cat food PERFECT FIT for cats",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "img_url": "03",
@@ -48,7 +48,7 @@
         "labels": [ "popular", "sale" ]
     },
     {
-        "id": 4,
+        "id": "4",
         "title": "Sunsun Goldfish Aquarium",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "img_url": "04",
@@ -60,7 +60,7 @@
         "labels": [ "best for fish", "sale" ]
     },
     {
-        "id": 5,
+        "id": "5",
         "title": "Cat toy Fishing rod",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "img_url": "05",
@@ -72,7 +72,7 @@
         "labels": [ "best for cats" ]
     },
     {
-        "id": 6,
+        "id": "6",
         "title": "Spacious Bird Cage Feather Palace",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "img_url": "06",
@@ -84,7 +84,7 @@
         "labels": [ "popular", "best for birds" ]
     },
     {
-        "id": 7,
+        "id": "7",
         "title": "Adjustable stand with bowls chrome",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "img_url": "07",
@@ -96,7 +96,7 @@
         "labels": [ "best for dogs" ]
     },
     {
-        "id": 8,
+        "id": "8",
         "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "img_url": "00",
@@ -108,7 +108,7 @@
         "labels": [ ]
     },
     {
-        "id": 9,
+        "id": "9",
         "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "img_url": "00",
@@ -120,7 +120,7 @@
         "labels": [ ]
     },
     {
-        "id": 10,
+        "id": "10",
         "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "img_url": "00",
@@ -132,7 +132,7 @@
         "labels": [ ]
     },
     {
-        "id": 11,
+        "id": "11",
         "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "img_url": "00",
@@ -144,7 +144,7 @@
         "labels": [ ]
     },
     {
-        "id": 12,
+        "id": "12",
         "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "img_url": "00",
@@ -156,7 +156,7 @@
         "labels": [ ]
     },
     {
-        "id": 13,
+        "id": "13",
         "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "img_url": "00",
@@ -168,7 +168,7 @@
         "labels": [ ]
     },
     {
-        "id": 14,
+        "id": "14",
         "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "img_url": "00",
@@ -180,7 +180,7 @@
         "labels": [ ]
     },
     {
-        "id": 15,
+        "id": "15",
         "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "img_url": "00",
@@ -192,7 +192,7 @@
         "labels": [ ]
     },
     {
-        "id": 16,
+        "id": "16",
         "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "img_url": "00",
@@ -204,7 +204,7 @@
         "labels": [ ]
     },
     {
-        "id": 17,
+        "id": "17",
         "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "img_url": "00",
@@ -216,7 +216,7 @@
         "labels": [ ]
     },
     {
-        "id": 18,
+        "id": "18",
         "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "img_url": "00",
@@ -228,7 +228,7 @@
         "labels": [ ]
     },
     {
-        "id": 19,
+        "id": "19",
         "title": "Brit Premium Dog Puppy",
         "description": "Our high-quality dog food is crafted with real chicken (or salmon/lamb/beef), wholesome grains, and nutrient-rich vegetables to provide complete and balanced nutrition for your canine companion. ",
         "img_url": "00",

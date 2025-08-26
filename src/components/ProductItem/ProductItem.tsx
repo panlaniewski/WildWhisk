@@ -4,6 +4,8 @@ import type { IProduct } from '../../models/IProduct'
 import Button from '../UI/Button/Button';
 import { useAppDispatch, useAppSelector } from '../../hooks/redux';
 import { FavoritesSlice } from '../../store/reducers/FavoritesSlice';
+import { CartSlice } from '../../store/reducers/CartSlice';
+import { Link } from 'react-router-dom';
 
 interface ProductItem {
     product: IProduct;
@@ -13,7 +15,11 @@ const ProductItem: FC<ProductItem> = ({product}) => {
     const dispatch = useAppDispatch()
     const { favorites } = useAppSelector(state => state.FavoriteReducer)
     const isFavorite = favorites.find(favorite => favorite.id === product.id)
-    const { toggleFavorite } = FavoritesSlice.actions
+    const { toggleFavorite } = FavoritesSlice.actions;
+
+    const { cart } = useAppSelector(state => state.CartReducer);
+    const { addToCart } = CartSlice.actions;
+    const isInCard = cart.find(item => item.id === product.id)
 
     return (
         <div className={styles.product}>
@@ -37,11 +43,19 @@ const ProductItem: FC<ProductItem> = ({product}) => {
                     </svg>
                 </button>
                 <div className={styles.thumbnail}>
-                    <img src={`/img/${product.img_url}.jpg`} alt="product image" />
+                    <Link to={`products/${product.id}`}>
+                        <img 
+                            src={`/img/${product.img_url}.jpg`} 
+                            alt="product image" 
+                            className={styles.img}
+                        />
+                    </Link>
                 </div>
             </div>
             <div className={styles.contant}>
-                <h3 className={styles.title}>{product.title}</h3>
+                <Link to={`products/${product.id}`}>
+                    <h3 className={styles.title}>{product.title}</h3>
+                </Link>
                 {product.sale
                     ? <div className={`${styles.sale} ${styles.price}`}>
                         Price: ${(product.price - (product.sale / 100) * product.price).toFixed(2)} 
@@ -51,7 +65,12 @@ const ProductItem: FC<ProductItem> = ({product}) => {
                         Price: <span>${product.price}</span>
                     </div>
                 }
-                <Button>Add to card</Button>
+                <Button 
+                    className={`${isInCard ? styles.card_active : ''}`}
+                    onClick={() => dispatch(addToCart(product))}
+                >
+                    {isInCard ? "In card" : "Add to card" }
+                </Button>
             </div>
         </div>
     )

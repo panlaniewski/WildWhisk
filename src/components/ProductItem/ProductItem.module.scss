@@ -71,8 +71,7 @@
         fill: var(--red-color);
     }
 }
-.thumbnail {
-}
+.thumbnail {}
 .contant {
     padding-top: 10px;
     display: flex;
@@ -97,4 +96,9 @@
         color: #C7C7C7;
         text-decoration: line-through;
     }
+}
+.card_active {
+    border: 2px solid var(--orange-color);
+    background-color: var(--bg-color);
+    transition: all .3s ease;
 }

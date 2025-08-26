@@ -1,6 +1,6 @@
 import { type FC } from 'react'
 import type { IProduct } from '../../models/IProduct'
-import type { IFilter } from '../../App';
+import type { IFilter } from '../../pages/Products';
 import ProductFilter from '../Filter/ProductFilter'
 import Select from '../UI/Select/Select'
 import styles from "./Page.module.scss"
@@ -18,30 +18,29 @@ interface IPage {
 
 const Page: FC<IPage> = ({filteredProducts, filter, setFilter, isLoading, error}) => {
     return (
-        <div className={styles.page}>
-            <div className={styles.container}>
-                <div className={styles.head}>
-                    <ProductFilter filter={filter} setFilter={setFilter} />
-                    <Select
-                        filter={filter}
-                        setFilter={setFilter}
-                        options={[
-                            { value: 'popular', name: 'popular' },
-                            { value: 'good deal', name: 'good deal' },
-                            { value: 'expensive', name: 'first expensive' },
-                            { value: 'cheap', name: 'first cheap' },
-                        ]}  
-                    />
-                </div>
-                <div className={styles.body}>
-                    {isLoading && <div className={styles.loading}>Loading...</div>}
-                    {error && <div className={styles.error}>Error! Cannot load products</div>}
-                    {filteredProducts && filteredProducts.map(product => 
-                        <ProductItem key={product.id} product={product} />
-                    )}
-                </div>
+        <>
+            <div className={styles.head}>
+                <ProductFilter filter={filter} setFilter={setFilter} />
+                <Select
+                    filter={filter}
+                    setFilter={setFilter}
+                    options={[
+                        { value: 'popular', name: 'popular' },
+                        { value: 'good deal', name: 'good deal' },
+                        { value: 'expensive', name: 'first expensive' },
+                        { value: 'cheap', name: 'first cheap' },
+                    ]}  
+                />
             </div>
-        </div>
+            <div className={styles.body}>
+                {isLoading && <div className={styles.loading}>Loading...</div>}
+                {error && <div className={styles.error}>Error! Cannot load products</div>}
+                {!isLoading && filteredProducts.length === 0 && <div className={styles.loading}>No products</div>}
+                {filteredProducts && filteredProducts.map(product => 
+                    <ProductItem key={Number(product.id)} product={product} />
+                )}
+            </div>
+        </>
     )
 }
 

@@ -74,3 +74,25 @@
     align-items: center;
     justify-content: center;
 }
+.card {
+    background-color: var(--orange-color);
+    padding: 7px 23px;
+    border-radius: 30px;
+    transition: background-color .3s ease;
+    position: relative;
+    & a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 7px;
+        font-size: 32px;
+        font-weight: 600;
+        color: #FFFF;
+    }
+    @media (any-hover: hover) {
+        &:hover {
+            background-color: #eea238;
+            transition: background-color .3s ease;
+        }
+    }
+}

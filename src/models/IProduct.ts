@@ -15,7 +15,7 @@ export type Category =
     'fish';
 
 export interface IProduct {
-    id: number;
+    id: string;
     title: string;
     description?: string;
     img_url: string;

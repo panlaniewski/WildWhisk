@@ -1,35 +1,20 @@
-import { useState } from 'react'
-import './App.scss'
-import Header from './components/Header/Header'
-import { productAPI } from './services/ProductService'
-import type { Category, Labels } from './models/IProduct'
-import { useProductsFilter } from './hooks/useProductsFilter'
-import Footer from './components/Footer/Footer'
-import Page from './components/Page/Page'
+import { BrowserRouter } from "react-router-dom"
+import Header from "./components/Header/Header"
+import Footer from "./components/Footer/Footer"
+import AppRouter from "./components/AppRouter/AppRouter"
 
-export interface IFilter {
-    sort: string | Labels;
-    query: string;
-    category: Category;
-}
 
 const App = () => {
-    const { data: products, isLoading, error } = productAPI.useFetchAllProductsQuery({page: 1, limit: 8});
-    const [filter, setFilter] = useState<IFilter>({ sort: 'popular', query: '', category: 'all' });
-    const filteredProducts = useProductsFilter(products ? products : [], filter.sort, filter.query, filter.category);
-
     return (
-        <>
-           <Header filter={filter} setFilter={setFilter} />
-           <Page 
-                filteredProducts={filteredProducts} 
-                filter={filter}
-                setFilter={setFilter}
-                isLoading={isLoading}
-                error={error}
-            />
-           <Footer />
-        </>
+        <BrowserRouter>
+            <Header />
+            <div className="page">
+                <div className="page__container">
+                    <AppRouter />
+                </div>
+            </div>
+            <Footer />
+        </BrowserRouter>
     )
 }
 
