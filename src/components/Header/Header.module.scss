@@ -14,8 +14,16 @@
     margin: 0 auto;
     display: flex;
     flex-wrap: wrap;
-    column-gap: 17px;
+    column-gap: 34px;
     row-gap: 20px;
+    @media (max-width: 1023.99px) {
+        align-items: center;
+    }
+}
+.logo {
+    @media (max-width: 1023.99px) {
+        flex: 1 1 auto;
+    }
 }
 .link {
     display: flex;
@@ -31,9 +39,12 @@
     border: 3px solid var(--orange-color);
     border-radius: 25px;
     gap: 5px;
-    margin-left: 17px;
     & input {
         width: 100%;
+    }
+    @media (max-width: 1023.99px) {
+        flex: 0 0 auto;
+        align-items: center;
     }
 }
 .btn {
@@ -94,5 +105,95 @@
             background-color: #eea238;
             transition: background-color .3s ease;
         }
+    }
+}
+.actions {
+    flex: 1 1 auto;
+    @media (max-width: 1023.99px) {
+        display: none; 
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background-color: transparent;
+        z-index: 25; 
+        transition: background-color 0.3s ease, opacity 0.3s ease;
+        opacity: 0;
+        pointer-events: none; 
+        &.active {
+            @media (max-width: 1023.99px) {
+                display: block;
+                background-color: #00000035; 
+                opacity: 1;
+                pointer-events: auto;
+            }
+            &.actions_items {
+                @media (max-width: 1023.99px) {
+                    transition: all .3s ease;
+                    right: 0;
+                }
+            }
+        }
+    }
+}
+.actions_items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 17px;
+    @media (max-width: 1023.99px) {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        height: 100vh;
+        width: 60vw;
+        flex-direction: column;
+        gap: 35px;
+        background-color: var(--bg-color);
+        padding: 30px;
+        transition: all .3s ease;
+    }
+}
+.actions {
+    @media (max-width: 1023.99px) {
+        transition: all .3s ease;
+        right: 0;
+    }
+}
+.actions.active .actions_items {
+    @media (max-width: 1023.99px) {
+        transition: all .3s ease;
+        right: 0;
+    }
+}
+.burger {
+    display: block;
+    width: 55px;
+    height: 45px;
+    position: relative;
+    &:before,
+    &:after,
+    & span {
+        position: absolute;
+        width: 100%;
+        height: 6px;
+        left: 0;
+        background-color: var(--main-color);
+        border-radius: 10px;
+        transition: all .3s ease 0s;
+    }
+    &:before{
+        content: '';
+        top: 0;
+    }
+    &:after{
+        content: '';
+        bottom: 0;
+    }
+    & span{
+        top: 20px;
+    }
+    @media (min-width: 1023.98px) {
+        display: none;
     }
 }

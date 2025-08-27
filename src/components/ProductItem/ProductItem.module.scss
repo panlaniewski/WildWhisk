@@ -71,7 +71,9 @@
         fill: var(--red-color);
     }
 }
-.thumbnail {}
+.thumbnail {
+    text-align: center;
+}
 .contant {
     padding-top: 10px;
     display: flex;

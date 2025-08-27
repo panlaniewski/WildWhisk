@@ -1,17 +1,13 @@
 import { Route, Routes } from 'react-router-dom'
-import Cart from '../../pages/Cart'
-import Products from '../../pages/Products'
-import Error from '../../pages/Error'
-import ProductId from '../../pages/ProductId'
+import { routes } from '../../router/routes'
 
 const AppRouter = () => {
     return (
         <div>
             <Routes>
-                <Route path="/cart" element={<Cart />} />
-                <Route path="/" element={<Products />} />
-                <Route path="products/:id" element={<ProductId />} />
-                <Route path="*" element={<Error />}/>
+                {routes.map(route => 
+                    <Route path={route.path} element={route.element} />
+                )}
             </Routes>
         </div>
     )

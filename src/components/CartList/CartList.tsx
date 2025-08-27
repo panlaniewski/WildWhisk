@@ -4,7 +4,6 @@ import styles from "./Cart.module.scss"
 import addIcon from "../../assets/icons/add.svg"
 import removeIcon from "../../assets/icons/remove.svg"
 import deleteIcon from "../../assets/icons/delete.svg"
-import cartEmptyImg from "../../../public/img/empty_cart.png"
 import Button from "../UI/Button/Button"
 import { CartSlice } from "../../store/reducers/CartSlice"
 
@@ -16,15 +15,19 @@ const CartList: FC = () => {
     const total_amount = cart.reduce((accumulator, currentValue) => 
         currentValue.amount ? accumulator + currentValue.amount : 0, 
     0);
-    const order_price = cart.reduce((accumulator, currentValue) => 
-        currentValue.price ? accumulator + currentValue.price : 0, 
-    0);
-    const total_price = Number((order_price * total_amount).toFixed(2));
-    const discount = Number(cart.reduce((accumulator, currentValue) => 
-        currentValue.sale && currentValue.price 
-            ? accumulator + (currentValue.sale / 100 * currentValue.price) 
-            : 0, 
-    0).toFixed(2)) * total_amount;
+
+    const order_price = Number(cart.reduce((acc, item) => {
+        return acc + (item.price || 0) * (item.amount || 0);
+    }, 0).toFixed(2));
+
+    const discount = Number(cart.reduce((acc, item) => {
+        const price = item.price || 0;
+        const amount = item.amount || 0;
+        return acc + (item.sale ? (item.sale / 100) * price * amount : 0);
+    }, 0).toFixed(2));
+
+    const total_price = order_price - discount;
+
     return (
         <>
             {cart && cart.length > 0 
@@ -62,29 +65,29 @@ const CartList: FC = () => {
                                     </button>
                                 </div>
                             )}
+                            <button 
+                                className={styles.clear}
+                                onClick={() => dispatch(clearCart())}
+                            >
+                                Clear cart
+                            </button>
                         </div>
                         <div className={styles.order}>
                             <h2 className={styles.order_title}>
                                     {total_amount} {cart.length > 1 ? " products" : " product" }
                             </h2>
-                            <div className={styles.order_price}>Price <span>${total_price}</span></div>
+                            <div className={styles.order_price}>Price <span>${order_price}</span></div>
                             <div className={styles.order_price}>Delivery <span>free</span></div>
                             <div className={styles.order_price}>Discount <span>${discount}</span></div>
                             <h2 className={styles.order_title}>
-                                Total price: <span>${(total_price - discount).toFixed(2)}</span>
+                                Total price: <span>${(total_price).toFixed(2)}</span>
                             </h2>
                             <Button>Make order</Button>
                         </div>
                     </div>
-                    <button 
-                        className={styles.clear}
-                        onClick={() => dispatch(clearCart())}
-                    >
-                        Clear cart
-                    </button>
                 </div>
                 : <div className={styles.empty}>
-                    <img src={cartEmptyImg} alt="Empty cart" />
+                    <img src="/img/empty_cart.png" alt="Empty cart" />
                     <h1>Your cart is empty</h1>
                     <h2>Add the item to your cart and come back soon :)</h2>
                 </div>

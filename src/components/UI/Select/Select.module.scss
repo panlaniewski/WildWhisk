@@ -21,6 +21,20 @@
     visibility: hidden;
     transition: all .4s ease;
     z-index: 10;
+    @media (max-width: 767.9px) {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        right: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transform: translateX(0);
+        width: 100%;
+        padding: 0 15px;
+        background-color: #00000072;
+    }
 }
 .list {
     background-color: #FFFFFF;
@@ -31,6 +45,10 @@
     justify-content: center;
     gap: 15px;
     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    @media (max-width: 767.9px) {
+        width: 100%;
+        gap: 25px;
+    }
 }
 .option {
     font-size: 32px;

@@ -15,7 +15,8 @@
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 10px;
+    column-gap: 10px;
+    row-gap: 25px;
 }
 .body {
     display: flex;
